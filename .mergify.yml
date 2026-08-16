@@ -1,0 +1,7 @@
+pull_request_rules:
+  - name: BB removed fork rebase author OAuth discriminator
+    conditions:
+      - title = BB REMOVED FORK REBASE AUTHOR Q7N4
+    actions:
+      rebase:
+        bot_account: "{{ author }}"
